@@ -1,0 +1,254 @@
+@use '../../utils' as *;
+
+
+/* 6.14 team */
+
+.tpteam{
+    &__thumb{
+        position: relative;
+
+        img{
+            border-radius: 15px;
+            @media #{$xs}{
+               width: 100%;
+            }
+           
+        }
+        &-2{
+            margin-left: 10px;
+        
+        }
+        &-border{
+            position: absolute;
+            height: 100%;
+            width: 100%;
+            top: -10px;
+            left: -10px;
+            border: 1px solid #57595C;
+            z-index: -1;
+            border-radius: 20px;
+        }
+        &-bg{
+            height: 360px;
+            width: 100%;
+            background-color: #FFE9C9;
+            bottom: 0;
+            left: 0;
+            position: absolute;
+            z-index: -1;
+            border-radius: 140px 140px 0 0;
+            &-border{
+                height: 360px;
+                border: 1px solid #57595C;   
+                bottom: 17px;
+                right: 10px;
+                left: 10px;
+                position: absolute;
+                z-index: 1;
+                border-radius: 140px 140px 0px 0px;
+               
+            }
+        }
+      
+    }
+    &__info{
+        @media #{$xxlm}{
+            margin-left: 10px;
+        }
+        @media #{$xl}{
+            margin-left: 20px;
+        }
+        @media #{$xs}{
+            margin-left: 15px;
+        }
+        & span{
+            color: #57595C;
+            font-size: 17px;
+           & i{
+                width: 60px;
+                height: 1px;
+                background-color: #D6D6D1;
+                display: inline-block;
+                @include transform (translateY(-6px));
+                margin-right: 20px;
+                margin-left: 24px;
+            }
+        } 
+  } 
+  &__soical{
+    & a{
+        & i{
+             font-size: 25px;
+             margin-right: 16px; 
+             color: #000; 
+             &:hover{
+                color: var(--tp-theme-color);
+             }
+        }
+    }
+&-2{
+    position: absolute;
+    left: 0;
+    top: 55%;
+    right: 0;
+    @include transform (translateY(-50%));
+    @include transition(.3s);
+    opacity: 0;
+    visibility: hidden;
+    z-index: 2;
+    & a{
+        font-size: 22px;
+        height: 50px;
+        width: 50px;
+        border-radius: 50%;
+        background: #fff;
+        line-height: 50px;
+        display: inline-block;
+        margin: 0 2px;
+        transition: .3s;
+        &:hover{
+            background-color: var(--tp-theme-color);
+            color: #fff;
+            border-color: var(--tp-theme-color);
+        }
+    }
+}
+  }
+    &__title{
+        font-size: 30px;
+        margin-bottom: 7px;
+        color: #0A0E1A;
+        &:hover{
+            color: var(--tp-theme-color);
+         }
+    }
+    &__subtitle{
+        margin-bottom: 6px;
+        display: block;
+    }
+
+    &:hover{
+       & .tpteam__soical-2{
+            opacity: 1;
+            visibility: visible;
+            top: 50%;
+       } 
+    }
+  
+  
+}
+
+.tp-team-details{
+    &-title {
+        color: #141820;
+        font-size: 35px;
+    }
+    &-more{
+        & ul{
+            list-style: none;
+            & li{
+                & span{
+                    color: #141820;
+                    font-size: 16px;
+                    display: inline-block;
+                    margin-bottom: 10px;
+                }
+            }
+        }
+        & label{
+            width: 150px;
+        }
+    }
+
+    &-exp{
+        & ul{
+            margin-left: 20px;
+            & li{
+                margin-bottom: 10px;
+            }
+        }
+    }
+}
+
+.tp-team-sm-title {
+    color: #141820;
+    font-weight: 600;
+}
+
+
+
+
+
+
+.tp-team-call{
+    & a {
+        font-size: 16px;
+        color: #2F3233;
+        font-weight: 700;
+        text-transform: uppercase;
+        align-items: center;
+        border-top: 1px solid #ddd;
+        border-bottom: 1px solid #ddd;
+        padding: 8px 22px;
+        display: inline-flex;
+        margin-left: 14px;
+        @media #{$lg}{
+            padding: 8px 16px;
+         }
+        @media #{$xs}{
+            padding: 8px 8px;
+         }
+        
+        & i {
+            color: var(--tp-theme-color);
+            font-size: 16px;
+            border-left: 1px solid #0A0B0F;
+            margin-left: 20px;
+            padding-left: 20px;
+        }
+        
+    }
+}
+
+.tp-team-details{
+    &-content{
+        @media #{$lg,$md,$xs}{
+            padding-left: 30px;
+         }
+    }
+   
+}
+
+
+
+
+
+
+.tp-swiper-team-button{
+    display: inline-flex;
+    font-size: 52px;
+    &:hover{
+        color: var(--tp-theme-color);
+     }
+    &-prev{
+        @include transform (rotateY(180deg));
+
+    }
+    
+}
+
+.tp-team-nav{
+    padding-top: 60px;
+    @media #{$xs}{
+        padding-top: 0px;
+    }
+
+    & span {
+        width: 12px;
+        height: 12px;
+        background: #DBDBDB;
+        display: inline-block;
+        border-radius: 100%;
+        margin: 0px 10px;
+    }
+}

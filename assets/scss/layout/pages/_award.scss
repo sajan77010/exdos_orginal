@@ -1,0 +1,76 @@
+@use '../../utils' as *;
+
+/* 6.2 Award */
+
+.tpaward{
+
+    border-bottom: 1px solid #57595C;
+    padding: 25px 0px;
+
+    &-wrapper{
+        padding-right: 70px;
+        @media #{$xl}{
+            margin-right: -26px;
+        }
+    }
+  
+   
+
+    & span{
+        font-size: 20px;
+        display: block;
+        margin-bottom: 8px;
+    }
+    
+    &__title{
+        font-size: 30px;
+        margin: 0px;
+    }
+}
+
+.tpaward-wrapper{
+
+    & .row{
+        & .col-md-6:nth-child(even){
+            & .tpaward{
+                padding-left: 57px;
+                border-left: 1px solid #57595C;
+                @media #{$xl}{
+                    padding-left: 33px;
+                }
+                @media #{$xs}{
+                    padding-left: 0px;
+                    border-left: 0px;
+                }
+            }
+        }
+
+        & .col-md-6:nth-child(1){
+            & .tpaward{
+                padding-top: 0px;
+                @media #{$xs}{
+                    margin-bottom: 20px;
+                }
+            }
+        }
+
+        & .col-md-6:nth-child(2){
+            & .tpaward{
+                padding-top: 0px;
+            }
+        }
+        & .col-md-6:nth-last-child(-n+2){
+            & .tpaward{
+                border-bottom: 0px;
+                padding-bottom: 0px;
+                @media #{$xs}{
+                    border-bottom: 1px solid #57595C;
+                    padding-bottom: 38px;
+                }
+            }
+        }
+      
+    }
+}
+
+

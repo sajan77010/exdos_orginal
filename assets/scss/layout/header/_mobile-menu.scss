@@ -1,0 +1,84 @@
+@use '../../utils' as *;
+
+/* 3.2 mobile-menu */
+
+.tp-offcanvas-menu ul {
+    list-style: none;
+    & li {
+        position: relative;
+        
+        & a{
+            padding: 9px 0;
+            display: block;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+            &:hover{
+                color: var(--tp-theme-color);
+            }
+        }
+        // &:not(:last-child){
+        //     & a{
+        //         border-bottom: 1px solid #ddd;
+        //     }
+        // }
+
+      
+     
+       
+
+        & > a{
+            border-bottom: 1px solid #ddd;
+        }
+    
+        &.active{
+            & > a{
+                color: var(--tp-theme-color);
+            }
+            & > .tp-menu-close{
+                border-color: var(--tp-theme-color);
+                color: #fff;
+                background-color: var(--tp-theme-color);
+
+                & i{
+                    @include transform (rotate(90deg));
+                }
+            }
+        }
+
+       & .sub-menu {
+            display: none;
+            padding-left: 30px;
+        }
+       
+        
+    }
+
+    
+}
+
+
+
+.tp-menu-close {
+    position: absolute;
+    right: 0;
+    border: 1px solid rgba($color: #000000, $alpha: 1.0);
+    font-size: 14px;
+    font-weight: 500;
+    height: 30px;
+    width: 30px;
+    text-align: center;
+    top: 6px;
+    line-height:31px;
+    &:hover{
+        background-color: var(--tp-theme-color);
+        color: #fff;
+        border-color: var(--tp-theme-color);
+    }
+
+    & i{
+        @include transition(.3s);
+    }
+}
+
+

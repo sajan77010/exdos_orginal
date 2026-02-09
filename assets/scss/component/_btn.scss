@@ -1,0 +1,228 @@
+@use '../utils' as *;
+
+/* 2.4 button */
+
+.tp-btn {
+    background: var(--tp-theme-color);
+    padding: 22px 46px;
+    font-size: 18px;
+    font-family: var(--tp-heading-fonts-fe);
+    display: inline-block;
+    border-radius: 5px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    @include transition(.3s);
+    @media #{$xs}{
+      margin-top: 60px;
+    }
+    &-wrap{
+        position: relative;
+        overflow: hidden;
+        display: block;
+    
+        & span{
+            @include transition(.3s);
+            display: block;
+            
+            &>i{
+                font-size: 16px;
+                @include transform(rotate(-40deg));
+                margin: 5px;
+            }
+        }
+    }
+    &-y-1{
+        @include transform(translateY(100%)); 
+    }
+    &-y-2{
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        @include transform(translateY(0));
+        
+        
+    }
+
+    &> i {
+        height: 106%;
+        width: 22px;
+        background-color: #71A2FF;
+        position: absolute;
+        right: -7px;
+        bottom: -6px;
+        @include transform(rotate(16deg));
+        @include transition(.3s);
+    }
+ 
+
+
+    &:hover{
+        & .tp-btn-y-1{
+            @include transform(translateY(0));
+            
+        }
+        & .tp-btn-y-2{
+            @include transform(translateY(100%));
+           
+            
+        }
+        & i{
+            right: -100%;
+        }
+        color: #fff;
+    }
+
+    &-orang{
+        background: var(--tp-theme-orange-color);
+        padding: 19px 48px;
+        font-size: 18px;
+        font-family: var(--tp-heading-fonts-fe);
+        display: inline-block;
+        border-radius: 5px;
+        color: #fff;
+        position: relative;
+        overflow: hidden;
+        
+        &>i {
+            height: 106%;
+            width: 22px;
+            background-color: #FFAD8A;
+            position: absolute;
+            right: -7px;
+            bottom: -6px;
+            @include transform(rotate(16deg));
+            @include transition(.3s);
+            
+        }
+     
+    
+    
+        &:hover{
+            & .tp-btn-y-1{
+                @include transform(translateY(0));
+                
+            }
+            & .tp-btn-y-2{
+                @include transform(translateY(100%));
+                 
+            }
+            & i{
+                right: -100%;
+            }
+            color: #fff;
+        }
+    
+    }
+
+    &-border{
+        border: 1px solid #57595C;
+        padding: 14px 35px;
+        font-size: 18px;
+        font-family: var(--tp-heading-fonts-fe);
+        display: inline-block;
+        border-radius: 10px;
+        transition: .3s;
+        &:hover{
+            background-color: var(--tp-theme-color);
+            color: #fff;
+            border-color: var(--tp-theme-color);
+        }
+    }
+}
+
+.tp-btn-sec {
+    background: var(--tp-theme-sec-color);
+    padding: 19px 48px;
+    font-size: 18px;
+    font-family: var(--tp-heading-fonts-fe);
+    display: inline-block;
+    border-radius: 5px;
+    color: #000;
+    position: relative;
+    overflow: hidden;
+
+    &-lg {
+        padding: 14px 40px;
+    }
+
+    @media #{$xs} {
+        margin-top: 20%;
+    }
+
+    & i {
+        height: 106%;
+        width: 22px;
+        background-color: #E5CF00;
+        position: absolute;
+        right: -7px;
+        bottom: -6px;
+        @include transform(rotate(16deg));
+        @include transition(.3s);
+    }
+ 
+
+
+    &:hover{
+        & .tp-btn-y-1{
+            @include transform(translateY(0));
+           
+        }
+        & .tp-btn-y-2{
+            @include transform(translateY(100%));
+            
+             
+        }
+        & i{
+            right: -100%;
+        }
+        color: #000;
+    }
+  
+  
+}
+
+.tp-price-btn{
+    & :hover{
+        background-color: var(--tp-theme-color);
+    }
+}
+
+.circle-icon-btn {
+    height: 60px;
+    width: 60px;
+    display: inline-block;
+    color: #000;
+    text-align: center;
+    border-radius: 50%;
+    line-height: 60px;
+    font-size: 15px;
+    border: 1px solid #000;
+    @include transition(.3s);
+    & i{
+        @include transform(rotate(-45deg));
+     
+    }
+    &:hover{
+        &.circle-icon-btn{
+            background-color: var(--tp-theme-orange-color);
+            color: #fff;
+            border: none;
+        }
+    }
+}
+
+
+.tp-sv-btn {
+    background: var(--tp-rom-color);
+    display: block;
+    padding: 6px 28px;
+    font-size: 18px;
+    font-family: var(--tp-font-heading);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    @include transition(.3s);
+}
+

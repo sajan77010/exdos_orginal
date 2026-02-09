@@ -1,0 +1,258 @@
+@use '../../utils' as *;
+
+/* 4.1 blog */
+
+.tpblog {
+
+    &__thumb {
+        & > img, & a> img{
+            border-radius: 20px;
+            width: 100%;
+        }
+    }
+
+    &__content {
+        
+        @media #{$xl}{
+            padding-left: 8px;
+        }
+        @media #{$lg}{
+            padding-left: 0px;
+        }
+        @media #{$md}{
+            padding-left: 0px;
+        }
+        @media #{$xs}{
+            padding-left: 15px;
+        }
+    }
+
+    &__meta {
+        display: flex;
+        flex-wrap: wrap;
+
+        & span {
+            font-size: 20px;
+            color: #59575c;
+            &:hover{
+                color: var(--tp-theme-color);
+             }
+
+            & i {
+                margin-right: 10px;
+            }
+
+        }
+
+        & cite {
+            width: 2px;
+            height: 16px;
+            background: #59575c;
+            display: inline-block;
+            margin: 0px 10px;
+            @include transform (translateY(4px));
+        }
+    }
+
+    &__title {
+        color: #0A0E1A;
+        font-family: var(--tp-heading-fonts-fe);
+        font-size: 30px;
+        font-weight: 400;
+        line-height: 1.2;
+        &:hover{
+            color: var(--tp-theme-color);
+         }
+        @media #{$xl}{
+            font-size: 20px;
+        }
+        @media #{$lg}{
+            font-size: 25px;
+        }
+        @media #{$md}{
+            font-size: 27px;
+        }
+        @media #{$xs}{
+            font-size: 26px;
+        }
+        &-4{
+            @media #{$xs}{
+                font-size: 20px;
+            }
+        }
+        &-5{
+            font-size: 20px;
+        }
+    }
+    &__btn{
+            color: #57595C;      
+            font-family: var(--tp-heading-fonts-fe);
+            font-size: 18px;
+            font-weight: 400;   
+            display: flex;
+            align-items: center;
+            &:hover{
+                color: var(--tp-theme-color);
+             }
+
+            & i{
+                margin-left: 8px;
+                @include transform (rotate(-45deg));
+                
+            }
+    }
+
+    &-2{
+        border: 1px solid #000;
+        position: relative;
+        border-radius: 0 20px 20px 0;
+        @media #{$xs}{
+            border-radius: 0;
+            padding: 5px;
+        }
+
+        .tpblog__thumb {
+            width: 200px;
+            flex: 0 0 auto;
+            margin-left: -3px;
+            height: 100%;
+            position: absolute;
+            @include transform (translateY(-12px));
+            left: 0;
+            top: 0;
+            @media #{$xs}{
+                position: static;
+                width: 100%;
+                @include transform (translateY(0));
+                margin: 0px;
+            }
+            & img{
+                height: calc(100% + 24px);
+                object-fit: cover;
+                @media #{$xs}{
+                    height: auto;
+                    width: 100%;
+                    margin: auto;
+                    
+                }
+            }
+
+        }
+        & .tpblog__content {
+            padding-left: 230px;
+            padding-top: 15px;
+            padding-bottom: 15px;
+            @media #{$lg}{
+                padding-left: 220px;
+                padding-right: 10px;
+            }
+            @media #{$md}{
+                padding-left: 200px;
+            }
+            @media #{$xs}{
+               padding: 18px 20px;
+
+            }
+        }
+    }
+}
+.tp-text{
+
+    &-btn{
+        color: #0A0E1A;      
+        font-family: var(--tp-heading-fonts-fe);
+        font-size: 18px;
+        font-weight: 400;   
+        display: flex;
+        align-items: center;
+            & a:hover{
+                color: var(--tp-theme-color);
+            }
+        & i{
+            margin-left: 8px;
+            @include transform (translateY(0px));
+           
+        }  
+
+    } 
+
+}
+
+
+
+
+
+.tpblog__content{
+    &-meta {
+        width: 55px;
+        height: 170px;
+        background: #FFE4FB;
+        text-align: center;
+        padding: 8px 0;
+        position: relative;
+        display: flex;
+        align-items: end;
+        justify-content: center;
+        flex: 0 0 auto;
+        border-radius: 10px;
+        
+        & i {
+            width: 45px;
+            height: 45px;
+            background: white;
+            text-align: center;
+            border-radius: 5px;
+            line-height: 45px;
+            margin: auto;
+            border: 1px solid #57595C;
+            border-radius: 10px;
+            
+        }
+        &span {
+            display: flex;
+            flex-direction: column-reverse;
+           
+        }
+        & cite {
+            width: 130px;
+            @include transform (rotate(-90deg));
+            left: -41px;
+            position: absolute;
+            top: 46px;
+            font-size: 15px;
+            font-weight: 500;
+            font-style: normal;
+        }
+    }
+    &-cirle {
+        & span{
+            & i {
+                margin-right: 10px;
+                
+            }
+        }
+    }
+
+ }
+
+
+
+ .tpblog__icon {
+    font-size: 56px;
+    position: relative;
+    & a:hover{
+        color: var(--tp-theme-color);
+    }
+}
+
+.tpblog__icon span {
+    width: 40px;
+    height: 40px;
+    background: #F8F5FF;
+    position: absolute;
+    border-radius: 30px;
+    top: 8px;
+    left: 28px;
+    z-index: -1;
+}
+

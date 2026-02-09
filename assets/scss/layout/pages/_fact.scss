@@ -1,0 +1,138 @@
+@use '../../utils' as *;
+
+/* 6.6 fact */
+
+.tpfact {
+    &__icons {
+        & span {
+            & i {
+                color: var(--tp-theme-sec-color);
+            }
+        }
+    }
+
+    &__title {
+        font-size: 30px;
+        color: #fff;
+        opacity: 0.5;
+        font-family: var(--tp-body-fonts-san);
+
+        @media #{$lg} {
+            font-size: 24px;
+        }
+    }
+
+    & span {
+        font-size: 110px;
+        color: #fff;
+        display: inline-flex;
+        line-height: 1;
+        font-family: var(--tp-body-fonts-san);
+    }
+
+    &-2 {
+        & .tpfact__icons{
+            & span {
+                & i {
+                    color:#57595C;
+                }
+            }
+            &-2{
+                position: relative;
+                & span{
+                    & i{
+                        color: var(--tp-theme-orange-color);
+                        @media #{$xxlm} {
+                            font-size: 70px;
+                        }
+                        @media #{$xl} {
+                            font-size: 60px;
+                        }
+                        @media #{$lg} {
+                            font-size: 55px;
+                        }
+                        @media #{$md} {
+                            font-size: 40px;
+                        }
+                        @media #{$xs} {
+                            font-size: 40px;
+                        }
+                    }
+                    & ::after{
+                        content: "";
+                        height: 100px;
+                        width: 1px;
+                        background-color: #D9D9D9;
+                        top: 10px;
+                        right: 0;
+                        position: absolute;
+                        @media #{$xl} {
+                            top: 0px;
+                            height: 80px;
+                        }
+                        @media #{$lg} {
+                            top: 0px;
+                            height: 75px;
+                        }
+                        @media #{$sm} {
+                            top: -10px;
+                            height: 80px;
+                        }
+                    }
+                }
+               
+            }
+        }
+        & .tpfact__text{
+
+            & .tpfact__title{
+                font-size: 23px;
+                color: #57595C;
+                opacity: 1;
+                @media #{$xl} {
+                    font-size: 15px;
+                }
+                @media #{$lg} {
+                    font-size: 18px;
+                }
+                @media #{$md} {
+                    font-size: 20px;
+                }
+                @media #{$sm} {
+                    font-size: 15px;
+                }
+                @media #{$xs} {
+                    font-size: 20px;
+                }
+
+
+            }
+
+            & span {
+                font-size: 90px;
+                color: #0A0E1A;
+                @media #{$xl} {
+                    font-size: 50px;
+                }
+                @media #{$lg} {
+                    font-size: 48px;
+                }
+                @media #{$md} {
+                    font-size: 80px;
+                }
+                @media #{$xs} {
+                    font-size: 40px;
+                }
+            }
+        }
+       
+    }
+
+
+}
+
+.tp-fact-img img{
+    width: 100%;
+}
+
+

@@ -1,0 +1,150 @@
+@use '../../utils' as *;
+
+/* 6.8 newsletter */
+
+.tp-newsletter{
+    &-margin{
+        margin-top: -100px;
+    }
+    &-bg{
+        padding: 54px;
+        border-radius: 20px;
+        @media #{$md}{
+            padding-left: 40px;
+            padding-right: 40px;
+        }
+        @media #{$xs}{
+            padding: 30px 20px;
+        }
+    }
+    &-box{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        @media #{$lg}{
+            margin-top: 20px;
+        }
+        @media #{$xs}{
+            display: block;
+        }
+
+        & input{
+            border-color: #fff;
+            color: #fff;
+            width: calc(100% - 210px);
+            position: absolute;
+            @media #{$lg}{
+                width: calc(100% - 250px);
+            }
+            @media #{$xs}{
+                width: 100%;
+                margin-bottom: 30px;
+            }
+    
+
+            &:focus{
+                border-color: #fff;
+            }
+
+            @include tp-placeholder{
+                color: #fff;
+            }
+
+            &-2{
+                & i{
+                    color: #000;
+                    bottom: 50%;
+                    position: absolute;
+                }
+            }
+        }
+        & i{
+            position: absolute;
+            right: 32%;
+            bottom: 24px;
+            color: #000;
+            top: 16px;
+            
+            @media #{$xxl}{
+                right: 28%;
+            }
+            @media #{$lg}{
+                right: 27%;
+            }
+            @media #{$md}{
+                right: 34%;
+            }
+            @media #{$xs}{
+                right: 2%;
+                bottom: 76%;
+            }
+        }
+
+      
+    }
+
+    
+    &-back{
+        color: #fff;
+        font-size: 100px;
+        opacity: 0.1;
+        position: absolute;
+        left: 110px;
+        bottom: -30px;
+        line-height: 1;  
+        @media #{$xl}{
+            font-size: 75px;
+            left: 50px;
+        }
+        @media #{$md}{
+            font-size: 70px;
+            left: 90px;
+            bottom: -24px;
+        }
+
+       
+    }
+    &-box-2{
+       
+        & input{
+            border-color: #000;
+            color: #000;
+
+            &:focus{
+                border-color: #000;
+            }
+    
+            @include tp-placeholder{
+                color: #000;
+            }
+
+        }
+        & .tp-newsletter-back{
+                color: #eeebe6;
+                opacity: 1;
+                left: 50px;
+
+                &-color{
+                    color: #C6E6F9;
+                }
+        }
+
+       
+       
+    }
+   
+
+}
+
+
+    
+
+// .tp-newsletter-input {
+//     position: absolute;
+//     right: 206px;
+//     top: 20%;
+// }
+
+
+
+

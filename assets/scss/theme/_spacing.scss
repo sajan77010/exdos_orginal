@@ -1,0 +1,128 @@
+@use '../utils' as *;
+
+/* 1.3 Default Spacing */
+
+/*--
+    - Margin & Padding
+-----------------------------------------*/
+/*-- Margin Top --*/
+@for $i from 1 through 150 {
+    .mt-#{1 * $i}{margin-top: 1px * $i;}
+}
+/*-- Margin Bottom --*/
+@for $i from 1 through 130 {
+    .mb-#{1 * $i}{margin-bottom: 1px *$i;}
+}
+/*-- Margin Left --*/
+@for $i from 1 through 150 {
+    .ml-#{1 * $i}{margin-left: 1px * $i;}
+}
+
+/*-- Margin Right --*/
+@for $i from 1 through 150 {
+    .mr-#{1 * $i}{margin-right: 1px *$i;}
+}
+
+/*-- Padding Top --*/
+@for $i from 1 through 130 {
+    .pt-#{1 * $i}{padding-top: 1px *$i;}
+}
+
+/*-- Padding Bottom --*/
+@for $i from 1 through 150 {
+    .pb-#{1 * $i}{padding-bottom: 1px *$i;}
+}
+
+/*-- Padding Left --*/
+@for $i from 1 through 150 {
+    .pl-#{1 * $i}{padding-left: 1px *$i;}
+}
+
+/*-- Padding Right --*/
+@for $i from 1 through 130 {
+    .pr-#{1 * $i}{padding-right: 1px *$i;}
+}
+
+.pl-225{
+    padding-left: 225px;
+}
+.pt-5 {
+    padding-top: 5px;
+}
+
+.pt-210 {
+    padding-top: 210px;
+}
+.pt-220 {
+    padding-top: 220px;
+}
+.pt-240 {
+    padding-top: 240px;
+}
+.pt-230 {
+    padding-top: 220px;
+}
+.pt-150{
+    padding-top: 150px;
+}
+.pt-180{
+    padding-top: 180px;
+}
+.pt-190{
+    padding-top: 190px;
+}
+.pt-200{
+    padding-top: 200px;
+}
+.pt-195{
+    padding-top: 195px;
+}
+
+.pb-180 {
+    padding-bottom: 180px;
+}
+.pb-190 {
+    padding-bottom: 190px;
+}
+.pb-100 {
+    padding-bottom: 100px;
+}
+.pb-150 {
+    padding-bottom: 150px;
+}
+.pb-200 {
+    padding-bottom: 200px;
+}
+
+.tp-section-m-70{
+    margin: 0 70px;
+    @media #{$xl,$lg,$md,$xs} {
+        margin: 0px;
+    }
+}
+
+.plr-100{
+    padding-left: 100px;
+    padding-right: 100px;
+    @media #{$xl} {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+    @media #{$lg,$md,$xs} {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
+.plr-80{
+    padding-left: 80px;
+    padding-right: 80px;
+    @media #{$xl} {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    @media #{$lg,$md,$xs} {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+}
+

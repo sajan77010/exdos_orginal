@@ -1,0 +1,76 @@
+@use '../utils' as *;
+
+/* 2.9 section-title */
+
+.tp-section {
+
+   &-subtitle {
+         font-size: 15px;
+         text-transform: uppercase;
+         color: #57595c;
+         font-family: var(--tp-heading-fonts-fe);
+         display: block;
+         
+         & i{
+            height: 10px;
+            width: 10px;
+            border-radius: 30px;
+            background-color: var(--tp-theme-color);
+            display: inline-block;
+            margin-right: 8px;
+         }
+         & .sub-dot-color{
+            background-color: var(--tp-theme-orange-color);
+         }
+         &-2{
+            &-white{
+               color: #A3AEC3;
+            }
+         }
+       
+      }
+      
+
+   &-title {
+      font-size: 60px;
+      color: #0A0E1A;
+      font-family: var(--tp-heading-fonts-fe);
+      font-style: normal;
+      font-weight: 400;
+      line-height: 1.1;
+     
+      &.tp-fs-40{
+         font-size: 40px;
+      }
+
+      & br {
+         @media #{$xs} {
+            display: none;
+         }
+      }
+
+      &-white {
+         color: #fff;
+      }
+
+      @media #{$lg} {
+         font-size: 50px;
+
+      }
+
+      @media #{$md} {
+         font-size: 40px;
+      }
+
+      @media #{$xs} {
+         font-size: 30px;
+
+      }
+   
+   }
+
+}
+
+.sub-dot-color{
+   background-color: var(--tp-theme-orange-color);
+}

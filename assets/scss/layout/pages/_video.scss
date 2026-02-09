@@ -1,0 +1,23 @@
+@use '../../utils' as *;
+
+
+/* 6.16 video */
+
+.tp-video-area {
+    padding: 300px 30px;
+
+    @media #{$xl,$lg,$md}{
+        padding: 200px 30px;;
+     }
+     @media #{$xs}{
+        padding: 100px 20px;;
+     }
+}
+
+
+.tp-play-btn.text-center img {
+   @media #{$xs}{
+      max-width: 50%;
+   }
+   
+}

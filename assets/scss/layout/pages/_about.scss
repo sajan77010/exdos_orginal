@@ -1,0 +1,357 @@
+@use '../../utils' as *;
+
+/* 6.1 About */
+
+.tp-about-2-wrapper {
+    @media #{$xl}{
+        padding-left: 130px; 
+     }
+     @media #{$lg,$md,$xs}{
+        padding-left: 0px; 
+     }
+    & p {
+        font-size: 17px;
+        line-height: 28px;
+        font-style: normal;
+        font-weight: 400;
+        font-family: var(--tp-body-fonts-san);
+    
+    }
+}
+.tp-about-box{
+    @media #{$md}{
+        padding-left: 0px; 
+     }
+}
+
+.tp-about{
+   &-img {
+        @media #{$xs}{
+            padding-left: 10px;
+        }
+    }
+}
+
+    
+    
+
+.tp-about-vidoe{
+    @media #{$xl}{
+        padding-left: 50px; 
+     }
+     @media #{$lg}{
+        padding-left: 40px; 
+     }
+     @media #{$md,$xs}{
+        padding-left: 10px; 
+     }
+    &-icon{
+
+        & a{
+            width: 80px;
+            height: 80px;
+            border: 1px solid #57595C;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 75px;
+            display: inline-block;
+            transition: .3s;
+            &:hover{
+                background-color: var(--tp-theme-color);
+                border-color: var(--tp-theme-color);
+                color: #fff;
+             }
+        }
+    }
+    & h4{
+        font-size: 30px;
+        color: #57595C;
+    }
+    
+}
+
+.tp-about-shape-1{
+    top: 15%;
+    left: -8%;
+    z-index: 1;
+}
+
+.tp-about-shape-2 {
+    right: 0px;
+    top: 0;
+    z-index: 1;
+}
+
+.tp-about-shape-3 {
+    top: 37%;
+    left: 31%;
+    z-index: 1;
+}
+
+.tp-section-about-title{
+    font-size: 60px;
+    text-transform: uppercase;
+    color: #0a0e1a;
+    font-family: var(--tp-heading-fonts-fe);
+    @media #{$xl}{
+        font-size: 50px;
+     }
+    @media #{$lg}{
+        font-size: 44px;
+     }
+     @media #{$md}{
+        font-size: 50px;
+     }
+    @media #{$xs}{
+        font-size: 40px;
+     }
+    &-white{
+        color: #fff;
+        @media #{$xs}{
+            font-size: 30px;
+         }
+    }
+    &-content-white{
+        color: #A3AEC3;
+        & b{
+            color: #fff;
+        }
+    }
+    &-40{
+        font-size: 40px;
+        @media #{$xs} {
+            font-size: 25px;
+        }
+    }
+    &-2{
+        @media #{$xl}{
+            font-size: 45px;
+         }
+    }
+    &-br{
+        & br{
+            @media #{$xl,$lg,$md,$xs}{
+                display: none;
+             }
+        }
+    }
+    &-5{
+        @media #{$md} {
+            font-size: 40px;
+         }
+         @media #{$xs} {
+            font-size: 30px;
+         }
+    }
+}
+.tp-fns-45{
+    @media #{$xl} {
+       font-size: 45px;
+    }
+    @media #{$lg} {
+        font-size: 48px;
+     }
+ }
+
+.tp-about-content{
+    & p{
+        font-size: 16px;
+    }
+    
+    & ul {
+        
+        & li{
+            list-style: none;
+            margin-bottom: 20px;
+            display: flex;
+            & i{
+                font-size: 30px;
+                color: #0a0e1a;
+                margin-right: 10px;
+                margin-top: 6px;
+            }
+            & span{
+                font-size: 30px;
+                line-height: 1.33;
+                font-family: var(--tp-heading-fonts-fe);
+                color: #0a0e1a;
+            }
+        }
+    }
+}
+
+.tp-about-circle-img {
+    position: absolute;
+    top: -20px;
+    right: 26%;
+    
+    & img{
+        max-width: inherit;
+    }
+}
+
+.tp-about{
+    &-thumb{
+        @media #{$xs}{
+            margin-left: 0;
+            margin-right: 0;
+         }
+        & >img{
+           position: relative;
+           z-index: 1;
+        }
+    }
+    &-circle{
+        width: 615px;
+        height: 596px;
+        background:var(--tp-theme-3-color);
+        position: absolute;
+        border-radius: 100%;
+        bottom: 0;
+        @media #{$xl} {
+            width: 550px;
+        }
+        @media #{$lg} {
+            width: 400px;
+            height: 400px;
+        }
+        @media #{$xs} {
+            width: 350px;
+            height: 350px;
+        }
+       
+    }
+
+}
+
+.tp-about-3{
+    &-shape-1{
+        left: -40px;
+        top: 135px;
+    }
+    &-shape-2{
+        right: 150px;
+        top: 5px;
+    }
+}
+
+
+.tp-founder-name {
+    color: #0A0E1A;
+}
+
+.tp-founder-sep {
+    height: 40px;
+    width: 1px;
+    background-color: red;
+    margin: 20px auto;
+}
+.tp-bg-circle{
+    border-radius: 360px;
+    margin: 0 100px;
+
+    @media #{$md,$xs} {
+        border-radius: 0px;
+    }
+    @media #{$xl,$lg,$md,$xs} {
+        margin: 0px;
+    }
+}
+
+.tp-about-box-right {
+    position: absolute;
+    width: 42.5%;
+    right: 0;
+    top: 0;
+    background-color: white;
+    @media #{$md} {
+        position: static;
+        width: 100%;
+        padding-top: 30px;
+        margin-top: 30px; 
+    }
+    @media #{$xs} {
+        position: static;
+        width: 100%;
+        padding-top: 30px;
+        margin-top: 30px; 
+    }
+}
+.tp-about-fact-area{
+    @media #{$md,$xs} {
+       padding-bottom: 0;
+    }
+}
+
+.tp-about-fact-box{
+    padding: 0 50px;
+    @media #{$xs}{
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
+
+
+
+.tp-about-feature{
+    &-icon {
+        & span {
+            font-size: 79px;
+            color: #0A0E1A;
+        }
+    }
+    &-title{
+        color: #0A0E1A;
+    }
+}
+
+
+.tp-exp {
+    background: var(--tp-theme-sec-color);
+    padding: 25px 47px;
+    border-radius: 10px;
+    z-index: 2;
+    position: relative;
+        &-wrapper{
+            position: absolute;
+            top: -100px;
+            right: 20px;
+            @media #{$xs}{
+                right: 0px;
+            }
+        } 
+    &-bg {
+        position: absolute;
+        background: #fff;
+        height: 100%;
+        width: 100%;
+        left: -10px;
+        bottom: -10px;
+        z-index: 1;
+        border-radius: 10px; 
+    }
+  
+    & h1 {
+        font-size: 100px;
+        color: #0A0E1A;
+    }
+    & h5 {
+        font-size: 30px;
+        color: #0A0E1A;
+    }
+    
+}
+.tp-about-skill-box{
+    @media #{$xs}{
+        padding-left: 20px; 
+    }
+}
+
+
+
+
+
+
+
+
+

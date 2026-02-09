@@ -1,0 +1,1 @@
+sass --watch "C:\Users\User\Desktop\New folder\assets\scss\style.scss":"C:\Users\User\Desktop\New folder\assets\css\style.css"

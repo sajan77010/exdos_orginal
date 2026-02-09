@@ -1,0 +1,119 @@
+@use '../../utils' as *;
+
+/* 6.11 process */
+
+
+.tpprocess{
+    &-border{
+        border: 1px solid #57595C;
+        border-radius: 166px;
+    }
+    &__step{
+        & span{
+            padding: 5px 24px;
+            background-color: var(--tp-theme-orange-color);
+            color: #fff;
+            border-radius: 30px;
+            @include transition(.3s);
+           
+        }
+    }
+    &:hover{
+        & .tpprocess__step{
+            & span{
+                background-color: var(--tp-theme-color);
+            }
+        }
+    }
+    &__title{
+        font-size: 30px;
+        color: #000;
+    }
+    & p{
+        font-size: 17px;
+        color: #57595C;
+    }
+    &__icon{
+        span{
+            font-size: 61px;
+            background: #FFE9C9;
+            width: 150px;
+            height: 150px;
+            display: inline-block;
+            text-align: center;
+            line-height: 160px;
+            border-radius: 100%;
+        }
+
+        &-2{
+            @media #{$xs} {
+                margin-bottom: 40px;
+             }
+            position: relative;
+             & span{
+                height: 259px;
+                width: 259px;
+                font-size: 145px;
+                line-height: 204px;
+                margin: auto;
+            }
+            &-pos{
+                & span{
+                    line-height: 370px;
+                }
+
+            & .tpprocess__count{
+                    bottom: inherit;
+                    top: -20px;
+            }
+            
+            }
+            &-pos-width{
+                & span{
+                    height: 249px;
+                    width: 249px;
+                }
+            }
+         
+   
+        }
+      
+    }
+
+
+}
+
+
+
+.tpprocess__count {
+    width: 77px;
+    height: 77px;
+    background-color: #FF3838;
+    border-radius: 100%;
+    color: #fff;
+    text-align: center;
+    line-height: 60px;
+    font-size: 30px;
+    position: absolute;
+    bottom: -18px;
+    left: 0;
+    right: 0;
+    margin: auto;
+    border: 8px solid #fff;
+    font-family: var(--tp-heading-fonts-fe);
+}
+
+.tpprocess__shape-2{
+    bottom: -28px;
+    left: -4px;
+}
+
+.tpprocess__shape {
+    bottom: -40px;
+    left: -5px;
+
+    &-3{
+        bottom: inherit;
+        top: -26px;
+    }
+}

@@ -1,0 +1,60 @@
+@use '../../utils' as *;
+
+/* 6.10 price */
+
+.tpprice{
+
+   &__icon{
+
+    position: relative;
+
+        & span{
+            font-size: 95px;
+            position: relative;
+            z-index: 2;
+            margin-left: 23px;
+            color: #0A0E1A;
+        }
+        &-shape {
+            position: absolute;
+            top: -10px;
+            left: 0;
+        }
+    }
+    &__price{
+        h4{
+            font-size: 70px;
+            color: #0A0E1A;
+        }
+    }
+    &__title{
+        font-size: 30px;
+        color: #0A0E1A;
+    }
+    &__sep{
+        border-bottom: 1px solid #0A0E1A;
+        margin-top: 15px;
+        margin-bottom: 18px;
+    }
+    &__features{
+
+        list-style: none;
+
+        & li {
+            color: #57595C;
+            margin-bottom: 16px;
+            & i{
+                font-size: 18px;
+                margin-right: 10px;
+            }
+            & span{
+                color: #57595C;
+                font-size: 17px;
+            }
+        }
+    }
+}
+
+
+
+

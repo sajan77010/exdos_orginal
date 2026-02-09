@@ -1,0 +1,61 @@
+@use '../utils' as *;
+
+/* 2.3 breadcrumb */
+
+.tp-breadcrumb{
+
+    &-space{
+        padding-top: 190px;
+        padding-bottom: 110px;
+    }
+    &-title{
+        font-size: 70px;
+        @media #{$xs}{
+            font-size: 50px;
+        }
+    }
+    &-list{
+        margin-left: 100px;
+       & span{
+            color: #B1B4BA;
+            display: inline-block;
+            margin: 0 2px;
+            &.active{
+               & a{
+                    color: var(--tp-theme-sec-color);
+                }
+            }
+           & a{
+                font-size: 20px;
+                font-weight: 500;
+                color: #B1B4BA;
+               
+            }
+            &.divr{
+                margin: 0 2px;
+            }
+        }
+    }
+}
+
+.tp-breadcrumb-shape{
+    &-1{
+        left: 10%;
+        top: 40%;
+        z-index: 1;
+    }
+    &-2{
+        right: 30%;
+        top: 33%;
+        z-index: 1;
+    }
+    &-3{
+        right: 9%;
+        top: 48%;
+        z-index: 1;
+    }
+}
+
+
+
+

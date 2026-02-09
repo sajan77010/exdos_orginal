@@ -1,0 +1,134 @@
+@use '../../utils' as *;
+
+/* 6.13 showcase */
+
+.tpshowcase{
+    @media #{$xs} {
+       padding-left: 25px;
+    }
+    &__thumb{
+        @media #{$md,$xs} {
+            margin-bottom: 30px;
+        }
+        & img{
+            @media #{$md,$xs} {
+                width: 100%;
+                margin-top: 20px;
+            }
+           
+        }
+    }
+    &__number{
+        @media #{$lg} {
+            bottom: -10px;
+        }
+        & span{
+            color: #A3AEC3;
+            font-size: 30px;
+            position: relative;
+            &::before{
+                width: 60px;
+                height: 1px;
+                content: "";
+                background: #A3AEC3;
+                position: absolute;
+                left: -68px;
+                top: 50%;
+                @media #{$lg} {
+                    width: 20px;
+                    left: -25px;
+                }
+                @media #{$md,$xs} {
+                    width: 20px;
+                    left: -25px;
+                }
+            }
+        }
+    }
+    &__cat{
+       & span{
+            color: #0A0E1A;
+            font-size: 15px;
+            background: #ffe9c9;
+            padding: 4px 15px;
+            border-radius: 15px;
+            text-transform: uppercase;
+            font-weight: 500;
+        }
+        
+    }
+    &__title{
+       
+        &.tp-text-black{
+            color: #0A0E1A;
+        }
+        & a{
+            color: #fff;
+            font-size: 40px;
+            &:hover{
+                color: var(--tp-theme-sec-color);
+            }
+            
+            @media #{$lg} {
+                font-size: 35px;
+            }
+            @media #{$xs} {
+                font-size: 30px;
+            }
+        }
+    }
+    &__btn{
+        & a{
+            color: #A3AEC3;
+            &:hover{
+                color: var(--tp-theme-sec-color);
+            }
+            @media #{$md} {
+                margin-bottom: 20px;
+            }
+        }
+    }
+ 
+    
+
+    &__tag{
+        font-size: 15px;
+        color: #0A0E1A;
+        text-transform: uppercase;
+        font-weight: 500;
+        background-color: #FFE9C9;
+        padding: 7px 18px;
+        border-radius: 30px;
+        display: inline-block;
+        line-height: 1;
+    }
+    &__heading{
+       
+        & a{
+            color: #0A0E1A;
+            font-weight: 500;
+            &:hover{
+                color: var(--tp-theme-sec-color);
+            }
+        }
+    }
+
+    &__border{
+        border: 1px solid #D9D9D9;
+    }
+    &__logo{
+        min-height: 320px;
+        padding: 30px;
+    }
+    &__content-box{
+        padding: 30px;
+        margin-left: -1px;
+        margin-bottom: -1px;
+        @media #{$md} {
+            margin: 30px 0;
+        }
+    }
+}
+
+
+

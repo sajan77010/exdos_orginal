@@ -1,0 +1,102 @@
+@use '../../utils' as *;
+ 
+/* 6.4 Contact */
+
+.fs-100{  
+    font-size: 100px;
+    @media #{$xs}{
+       font-size: 70px;
+     }
+}
+
+.tpform__title{
+    font-size: 30px;
+    color: #0A0E1A;
+    font-family: var(--tp-heading-fonts-fe);
+}
+
+.contact-form-box{
+    & input, & textarea {
+        border-color: #57595C;
+        color: #57595C;
+        font-family: var(--tp-heading-fonts-fe);
+        font-size: 15px;
+        text-transform: uppercase;
+    }
+}
+
+
+.tp-contact-img{
+    & img{
+        max-width: inherit;
+        margin-left: -50px;
+        @media #{$xl,$lg,$md,$xs} {
+            max-width: 100%;
+            margin-left: 0px;
+        }
+    }
+}
+
+.tp-contact-form-box {
+    & input, & textarea {
+        color: #57595C;
+        height: 60px;
+        border: 1px solid #57595C;
+        border-radius: 10px;
+        padding: 0 25px;
+
+    }
+    & textarea {
+        height: 160px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+    & .p-relative{
+        & i{
+            position: absolute;
+            right: 25px;
+            top: 25px;
+        }   
+    }
+ 
+}
+
+.tp-contact-info {
+    border: 1px solid #000;
+    padding: 50px 36px;
+}
+.tp-contact-info-icon i {
+    font-size: 75px;
+    color: #000000;
+}
+
+.tp-contact-info-text span {
+    font-size: 15px;
+    text-transform: uppercase;
+    color: #57595C;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.tp-contact-info-text p {
+    font-size: 30px;
+    color: #0A0E1A;
+    line-height: 1.2;
+    margin-left: -13px;
+    @media #{$lg}{
+        font-size: 20px
+     }
+     & a:hover{
+        color: var(--tp-theme-color);
+     }
+}
+
+
+.tp-map-area iframe {
+    height: 550px;
+    width: 100%;
+    @media #{$xs}{
+        height: 300px;
+     }
+}
+
